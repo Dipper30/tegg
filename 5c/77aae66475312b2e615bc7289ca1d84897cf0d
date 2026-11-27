@@ -1,0 +1,20 @@
+core/runtime/src/impl/ContextInitiator.ts
+  h_2d4e871931e47e 4,22-33,35-54,56-62
+core/runtime/src/impl/ContextObjectGraph.ts
+  h_2d4e871931e47e 25-28
+core/runtime/src/impl/ContextTiming.ts
+  h_2d4e871931e47e 1-131
+core/runtime/test/ContextTiming.test.ts
+  h_2d4e871931e47e 1-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5c77aae66475312b2e615bc7289ca1d84897cf0d",
+  "prompts": {},
+  "humans": {
+    "h_2d4e871931e47e": {
+      "author": "Dipper30 <ddddipper30@gmail.com>"
+    }
+  }
+}
